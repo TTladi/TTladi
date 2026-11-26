@@ -10,11 +10,11 @@
 
 <div align="center">
  
- 🔭 I’m currently working on **Tic Tac Toe Project**
+ 🔭 I’m currently working on **South African Employment Equity Longitudinal Analysis (2013-2024)** using SQL Server Management Studio & Power BI**
  
- 🌱 I’m currently learning **React**
+ 🌱 I’m currently deepening my skills in **Advanced T-SQL, DAX and Data Modelling**
 
-💬 Ask me about **Python, SQL, JavaScript... [here](https://github.com/TTladi/)**
+💬 Ask me about **SQL, Power BI, Python, Data Cleaning, or Web Development**
 
 ⚡ Fun fact **Until 2010, carrier pigeons were faster than the internet**
 
@@ -34,11 +34,16 @@
 
  <hr/>
  
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<h3 align="center">🛠 Languages, Databases & Analytics Tools 🛠</h3>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,vscode,github,git" />
-    <img src="https://skillicons.dev/icons?i=python,javascript,firebase,java,mysql,pandas,numpy" /><br>
+    <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
+    <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+    <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+   
 </div>
 
 <br/>
