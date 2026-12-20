@@ -8,7 +8,7 @@
 
 <div align="center">
 
-🔭 I’m currently building the Power BI dashboard for **Banking-Product-Recommendation-Analysis** (SQL Server & Power BI)
+🔭 I’m currently building the Power BI dashboard for **Banking Product Recommendation Analysis** (SQL Server & Power BI)
 
 ✅ Recently completed **South African Employment Equity Longitudinal Analysis (2013–2024)** using SQL Server Management Studio & Power BI
 
